@@ -105,7 +105,7 @@ NIXO doubles as a learning tool:
 - Strengthens Starknet as the privacy layer of Ethereum L2s
 
 ## Live Demo
-- **Web App**: https://nixo-gamma.vercel.app
+- **Web App**: https://nixo-privacy.vercel.app/
 - **Demo Video**: https://drive.google.com/file/d/1swrHAqwlkhoG2pek7KPgUcyZp0HC8iPT/view
  
 ## License
