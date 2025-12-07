@@ -108,3 +108,5 @@ NIXO doubles as a learning tool:
 - **Web App**: https://nixo-gamma.vercel.app
 - **Demo Video**: https://drive.google.com/file/d/1swrHAqwlkhoG2pek7KPgUcyZp0HC8iPT/view
  
+## License
+MIT
